@@ -1,0 +1,13 @@
+\newcommand{\entry}[4]{
+  \textbf{#1}%
+  \ifstrempty{#2}{}{, #2} \\
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l r}
+    #3
+  \end{tabular*}
+  \par\vspace{.5em}
+  \begin{itemize}
+    #4
+  \end{itemize}
+}
+
+\newcommand{\entrysep}{\vspace{1em}}
